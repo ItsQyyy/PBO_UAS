@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 
 import api from "../services/api";
-import StatCard from "../components/statcard";
+import StatCard from "../components/Statcard";
 
 const formatRupiah = (value) =>
     new Intl.NumberFormat("id-ID", {
